@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "notes": "Synthetic soul-eval prompts. All people, companies, numbers, and outcomes are invented fixtures and are not claims about Satya. No candidate outputs ship for these prompts; the point is to generate drafts for the blind Mom Test once real Satya samples exist.",
+  "prompts": [
+    {
+      "id": "late-night-ai-marketing",
+      "scenario": "social",
+      "energy": "espresso",
+      "prompt": "A friend asks what you really think of a viral post claiming 'AI will replace marketers in 2026.' The post cites a survey of 600 people who volunteered to answer; 71% said AI changed their job. Brief facts: 600 self-selected respondents; 71% said AI changed their job. Your view: the survey proves nothing about marketers as a whole, and the real shift is how fast drafts get made, not whether the job exists. Write the late-night message you would actually send."
+    },
+    {
+      "id": "linkedin-b2b-reply",
+      "scenario": "social",
+      "energy": "coffee",
+      "prompt": "Reply to a LinkedIn post arguing 'brands should stop posting on LinkedIn.' A commenter added: 'Most B2B posts are internal memos with the names removed.' Locate what is new in that comment, extend it, and redirect with a real question. Keep it under 90 words."
+    },
+    {
+      "id": "why-this-role-ops",
+      "scenario": "job-application",
+      "energy": "table",
+      "prompt": "Answer the application question 'Why do you want this role?' for an operations analyst position. Supplied facts: you like cleaning up messy data; you built an internal dashboard that saved your team 6 hours a week; you want a role closer to the data. Under 110 words. Do not invent experience."
+    },
+    {
+      "id": "dm-to-writer",
+      "scenario": "cold-outreach",
+      "energy": "coffee",
+      "prompt": "Write a short DM to a writer whose essay you read. Supplied facts: the essay line was 'dashboards are where decisions go to be postponed'; you run a weekly metrics review with six people; you want to know what they would cut from a typical executive dashboard. No pitch, no ask for a call, one real question, under 70 words."
+    },
+    {
+      "id": "follow-up-founder",
+      "scenario": "cold-outreach",
+      "energy": "table",
+      "prompt": "Write a follow-up to Maya, founder of a 12-person design studio. Supplied facts: you emailed five days ago about a small tool that turns Figma comments into tasks; you asked for 15 minutes; you now have a 2-minute demo. One follow-up only, no guilt, under 50 words."
+    },
+    {
+      "id": "congrats-teammate",
+      "scenario": "social",
+      "energy": "coffee",
+      "prompt": "Write a short public reply or DM to a former teammate, Priya, who just shipped a payments feature after 14 months. Supplied facts: she shipped it after 14 months; she once said the hardest part was getting three teams to agree on what 'refund' means. Keep the praise specific and warm, under 60 words."
+    },
+    {
+      "id": "seo-is-dead-disagreement",
+      "scenario": "social",
+      "energy": "coffee",
+      "prompt": "Reply to a peer's post claiming 'SEO is dead because AI answers everything.' Supplied facts: your agency's three clients got 38% more organic signups from long-tail comparison pages in Q4, and no lift from short how-to posts. Disagree with the claim, keep it likable, under 80 words."
+    },
+    {
+      "id": "failed-webinar-post",
+      "scenario": "social",
+      "energy": "coffee",
+      "prompt": "Write a short post about a failed campaign. Supplied facts: six weeks of work and $4,000 on a webinar; 11 signups; 3 people showed up; the registration page promised a template, the webinar was a pitch. End without a motivational bow."
+    },
+    {
+      "id": "small-win-support",
+      "scenario": "social",
+      "energy": "coffee",
+      "prompt": "Write a short X post about a small win. Supplied facts: the team rewrote reusable support macros and rebuilt the help center; the ticket backlog dropped 40% in three weeks; two people stopped working Saturdays. No new tool was bought."
+    },
+    {
+      "id": "apology-to-coworker",
+      "scenario": "cold-outreach",
+      "energy": "whisper",
+      "prompt": "Write a short DM to a co-worker. Supplied facts: you missed last Thursday's deck review, and when they asked where the deck was you snapped at them. You want to apologize plainly. No excuses, no jokes, under 60 words."
+    },
+    {
+      "id": "cover-letter-opener",
+      "scenario": "job-application",
+      "energy": "table",
+      "prompt": "Write the opening and one evidence paragraph of a cover letter for a support engineer role at a 40-person SaaS company. Supplied facts: three years in customer support; cut a ticket backlog by 40% with reusable macros and better help docs; likes debugging odd edge cases. Under 130 words."
+    },
+    {
+      "id": "brand-voice-contrarian",
+      "scenario": "social",
+      "energy": "coffee",
+      "prompt": "Write a short post arguing that most 'brand voice' docs are just lists of adjectives and the voice actually lives in the examples. Supplied facts: you have read 14 brand voice docs in the last year; every one used the word 'authentic'; not one included a full example post. Two reasons, one open question or hand-off, under 90 words."
+    }
+  ]
+}

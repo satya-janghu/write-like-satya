@@ -1,0 +1,13 @@
+# OS and logs
+.DS_Store
+*.log
+
+# Optional private calibration material
+voice/samples/*
+!voice/samples/README.md
+evals/soul/real/
+evals/soul/generated/
+evals/soul/round-*/
+
+# Dependencies (the skill has none, kept for safety)
+node_modules/

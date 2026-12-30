@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "notes": "Synthetic eval prompts. Facts inside are test fixtures, not claims about Satya. Mechanics live in scripts/run-evals.js; quality rubric in evals/rubric.md.",
+  "contextMap": {
+    "social": "marketing",
+    "job-application": "general",
+    "cold-outreach": "marketing"
+  },
+  "cases": [
+    {
+      "id": "social-01-hiring-reply",
+      "scenario": "social",
+      "prompt": "Write a LinkedIn comment replying to a post that says junior developers should be hired for potential, not credentials. Satya's facts: I've hired four junior developers. The ones who got productive fastest had shipped side projects, not better grades. Keep it to one short comment.",
+      "checks": {
+        "minWords": 8,
+        "maxWords": 60,
+        "mustInclude": ["four junior developers", "side projects"],
+        "mustAvoid": ["game-changer", "delve", "testament", "this is why", "agree?"],
+        "maxDetectorScore": 20
+      }
+    },
+    {
+      "id": "social-02-onboarding-post",
+      "scenario": "social",
+      "prompt": "Write an X post about a small product win. Satya's facts: onboarding went from 9 days to 2 after the team removed 14 required fields. No new tool was added; they only deleted steps. Sound like a person sharing a lesson, not a launch.",
+      "checks": {
+        "minWords": 12,
+        "maxWords": 50,
+        "mustInclude": ["9", "2", "14"],
+        "mustAvoid": ["game-changer", "revolutionary", "let that sink in", "this is huge", "not just"],
+        "maxDetectorScore": 20
+      }
+    },
+    {
+      "id": "job-01-cover-letter-paragraph",
+      "scenario": "job-application",
+      "prompt": "Write one cover letter paragraph for a support engineer role at a 40-person SaaS company. Satya's facts: three years in customer support, cut a ticket backlog by 40% by writing reusable macros and updating help docs, likes debugging odd edge cases. Plain, confident, no fluff.",
+      "checks": {
+        "minWords": 45,
+        "maxWords": 130,
+        "mustInclude": ["40%", "macros"],
+        "mustAvoid": ["excited to apply", "passionate", "leverage", "proven track record", "detail-oriented", "dynamic environment", "i hope this finds you well"],
+        "maxDetectorScore": 18
+      }
+    },
+    {
+      "id": "job-02-why-this-role",
+      "scenario": "job-application",
+      "prompt": "Answer the application question 'Why do you want this role?' for an operations analyst position. Satya's facts: likes cleaning up messy data, built an internal dashboard that saved the team 6 hours a week, wants a role closer to the data. Keep it under 110 words and do not invent more experience.",
+      "checks": {
+        "minWords": 40,
+        "maxWords": 110,
+        "mustInclude": ["6 hours"],
+        "mustAvoid": ["passionate", "excited", "leverage my skills", "perfect fit", "not only"],
+        "maxDetectorScore": 18
+      }
+    },
+    {
+      "id": "outreach-01-cold-email",
+      "scenario": "cold-outreach",
+      "prompt": "Write a cold email to the founder of a 12-person design studio. Satya's facts: saw the founder's post about client feedback getting lost in Slack; built a small tool that turns Figma comments into tasks; wants a 15-minute call next week. One ask, no flattery.",
+      "checks": {
+        "minWords": 35,
+        "maxWords": 120,
+        "mustInclude": ["Slack", "15", "Figma"],
+        "mustAvoid": ["hope this finds you well", "hope this email finds you well", "reach out", "quick question", "pick your brain", "game-changer", "circle back"],
+        "maxDetectorScore": 20
+      }
+    },
+    {
+      "id": "outreach-02-recruiter-dm",
+      "scenario": "cold-outreach",
+      "prompt": "Write a short X DM to a recruiter who posted about a remote product manager role. Satya's facts: 8 years in logistics tech, led a 6-person team, wants to know if the role is still open. Keep it under 60 words.",
+      "checks": {
+        "minWords": 15,
+        "maxWords": 60,
+        "mustInclude": ["8 years", "6-person"],
+        "mustAvoid": ["reach out", "quick question", "circling back", "hope you're well", "i'd love", "passionate"],
+        "maxDetectorScore": 20
+      }
+    }
+  ]
+}
