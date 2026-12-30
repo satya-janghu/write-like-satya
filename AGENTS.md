@@ -28,6 +28,15 @@ git clone https://github.com/satya-janghu/write-like-satya.git ~/.claude/skills/
 
 Generic skill ID: `write-like-satya`. In OpenCode, load it with the `skill` tool using `{"id":"write-like-satya"}` or mention `@write-like-satya`.
 
+Optional OpenCode slash command:
+
+```bash
+mkdir -p ~/.config/opencode/commands
+cp extras/opencode/commands/write-like-satya.md ~/.config/opencode/commands/write-like-satya.md
+```
+
+Then run `/write-like-satya <brief or draft>` (for example `/write-like-satya rewrite this DM: ...`). It loads this skill automatically. Copy from the clone path if your working directory is not the repo root.
+
 Other tools: put the folder in the directory your agent scans for `SKILL.md` skills, or load [SKILL.md](SKILL.md) as project rules. No build step. No API keys. Node.js 18+ is needed only for the scripts.
 
 ## If you are about to write or edit copy as Satya

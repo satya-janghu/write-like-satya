@@ -53,6 +53,7 @@ const REQUIRED = [
   "assets/scenario-intake.md",
   "assets/voice-profile-template.md",
   "assets/rewrite-prompt.md",
+  "extras/opencode/commands/write-like-satya.md",
   "voice/soul/README.md",
   "voice/soul/thinking-fingerprint.md",
   "voice/soul/dials.md",

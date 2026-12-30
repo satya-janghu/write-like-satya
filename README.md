@@ -89,6 +89,24 @@ OpenCode searches `.opencode/skills` from the current directory up to the filesy
 }
 ```
 
+**Optional OpenCode slash command (`/write-like-satya`):**
+
+```bash
+mkdir -p ~/.config/opencode/commands
+cp ~/.config/opencode/skills/write-like-satya/extras/opencode/commands/write-like-satya.md ~/.config/opencode/commands/write-like-satya.md
+```
+
+(If you cloned elsewhere, copy `extras/opencode/commands/write-like-satya.md` from your clone instead.) OpenCode reloads commands automatically. The command loads this skill, detects the scenario and mode from your request, runs the Soul Boot and Soul Pass, and returns the copy. Examples:
+
+```text
+/write-like-satya draft a LinkedIn comment on this post about junior developers. My facts: I've hired four junior developers; the fastest ones had shipped side projects, not better grades.
+/write-like-satya rewrite this cover letter paragraph: [paste]
+/write-like-satya audit this cold DM for hard-rule violations and robot symptoms: [paste]
+/write-like-satya make this reply more espresso: [paste]
+```
+
+With no arguments it asks for the brief or draft instead of guessing.
+
 ### Claude Code (personal or project)
 
 ```bash
@@ -266,6 +284,10 @@ write-like-satya/
 │   ├── scenario-intake.md        # questions and safe defaults
 │   ├── voice-profile-template.md # extraction template for samples
 │   └── rewrite-prompt.md         # standalone prompt blocks (soul included)
+├── extras/
+│   └── opencode/
+│       └── commands/
+│           └── write-like-satya.md  # optional /write-like-satya slash command
 ├── voice/
 │   ├── soul/
 │   │   ├── README.md
@@ -390,7 +412,7 @@ node scripts/validate.js --strict # any warning fails
 node scripts/validate.js --json
 ```
 
-Checks: 54 required files, `SKILL.md` frontmatter (name matches directory, description length), every relative Markdown link, open placeholder markers (ignoring code spans), `evals/cases.json`, `evals/soul/prompts.json`, a detector smoke test (AI probe must score issues, human probe must parse), and a soul-meter smoke test (robot probe must score medium/high, alive probe low). Exit 0 on pass, 1 on failure.
+Checks: 55 required files, `SKILL.md` frontmatter (name matches directory, description length), every relative Markdown link, open placeholder markers (ignoring code spans), `evals/cases.json`, `evals/soul/prompts.json`, a detector smoke test (AI probe must score issues, human probe must parse), and a soul-meter smoke test (robot probe must score medium/high, alive probe low). Exit 0 on pass, 1 on failure.
 
 ### `scripts/run-evals.js`
 
@@ -460,7 +482,7 @@ All fixtures are synthetic and labeled as such. No claim about Satya's real expe
 ## Status and verification
 
 - Version 2.1.0, final, public release. Approved on 2026-12-30.
-- `node scripts/validate.js --strict`: **PASS** (54/54 required files, all relative links resolve, no open placeholder markers, eval specs valid, detector and soul-meter smoke tests pass).
+- `node scripts/validate.js --strict`: **PASS** (55/55 required files, all relative links resolve, no open placeholder markers, eval specs valid, detector and soul-meter smoke tests pass).
 - `node scripts/run-evals.js`: **6 checked, 6 pass, 0 fail**.
 - The soul layer is derived from Satya's two author-supplied voice sources plus published craft research. No private journals or biographical answers were used, and none were invented. `voice/soul/lore.md` contains only supplied anchors plus runtime slots filled from each brief.
 
